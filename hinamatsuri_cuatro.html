@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ひな祭り - Zengaku</title>
+    <style>
+        /* Estilos generales */
+        body {
+            font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+            line-height: 1.8;
+            color: #4f4f4f;
+            background-color: #fffcf2;
+            font-size: 1.1em;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Nav Ajustado: Ahora NO baja con el scroll */
+        nav {
+            background-color: #fff5f7;
+            padding: 15px 25px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            /* Cambiado de sticky a relative para que se quede arriba */
+            position: relative; 
+            z-index: 100;
+            border-bottom: 2px solid #f2d5d8;
+        }
+
+        .nav-logo img {
+            height: 55px;
+            width: auto;
+            display: block;
+            border-radius: 5px;
+        }
+
+        #live-clock {
+            font-weight: bold;
+            color: #e36488;
+            font-size: 1.2em;
+            background: rgba(255, 255, 255, 0.6);
+            padding: 2px 12px;
+            border-radius: 12px;
+            margin-bottom: 5px;
+            display: inline-block;
+            box-shadow: inset 0 0 5px rgba(0,0,0,0.05);
+        }
+
+        .nav-info {
+            text-align: right;
+            font-size: 0.9em;
+            color: #7a7a7a;
+            line-height: 1.4;
+        }
+
+        /* Contenido Principal */
+        main {
+            max-width: 700px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #e36488;
+            font-size: 2.5em;
+            font-weight: 600;
+            margin-bottom: 40px;
+            font-family: 'Hiragino Mincho ProN', serif;
+            letter-spacing: 3px;
+        }
+
+        section {
+            background: #ffffff;
+            border-radius: 25px;
+            padding: 35px;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+            border: 1px solid #f9ebed;
+        }
+
+        h2 {
+            color: #e36488;
+            font-size: 1.7em;
+            margin-top: 0;
+            border-left: 8px solid #e36488;
+            padding-left: 18px;
+            margin-bottom: 25px;
+        }
+
+        .img-container {
+            width: 100%;
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        img.content-img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 20px;
+            box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+            display: inline-block;
+        }
+
+        .quiz-container {
+            background-color: #fffafb;
+            border: 1px solid #fce4e7;
+            border-radius: 22px;
+            padding: 30px;
+            margin-bottom: 30px;
+        }
+
+        .question {
+            font-weight: bold;
+            font-size: 1.25em;
+            color: #333;
+            margin-bottom: 18px;
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .question::before {
+            content: "🌸";
+            margin-right: 12px;
+        }
+
+        .answer {
+            font-weight: 800;
+            color: #d64760;
+            font-size: 1.5em;
+            margin: 20px 0;
+            display: block;
+            text-align: center;
+            letter-spacing: 1px;
+        }
+
+        .answer-correct {
+            color: #88ab5d;
+        }
+
+        footer {
+            text-align: center;
+            padding: 50px 20px;
+            background-color: #e36488;
+            color: #ffffff;
+            font-size: 1.1em;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-logo">
+            <img src="zengaku%20logo.jpg" alt="全学 Zengaku Logo">
+        </div>
+        <div class="nav-info">
+            <div id="live-clock">00:00:00</div><br>
+            <strong>全学</strong><br>
+            José David Guerra Torres<br>
+            2026年03月11日
+        </div>
+    </nav>
+
+    <main>
+        <h1>ひな祭り</h1>
+        
+        <div class="img-container">
+            <img src="hinamatsuri%20dolls.jpg" alt="雛人形" class="content-img">
+        </div>
+
+        <section>
+            <h2 style="text-align: center;">記述式 ひな祭り</h2>
+            <p><strong>意味:</strong> ひな祭りを飾るということは、お嬢様の幸せを願うことにつながります。</p>
+        </section>
+
+        <section>
+            <h2>食べ物</h2>
+            <div class="img-container">
+                <img src="菱餅.webp" alt="菱餅" class="content-img">
+            </div>
+            <p>現在の菱餅は赤白緑の三色がほとんどで、<strong>赤</strong>＝ももの花、<strong>白</strong>＝雪、<strong>緑</strong>＝ヨモギを表し、それぞれ魔除け、清浄、邪気祓いの願いが込められています。</p>
+        </section>
+
+        <section>
+            <h2>迷信</h2>
+            <div class="img-container">
+                <img src="迷信.jpg" alt="迷信" class="content-img">
+            </div>
+            <p>理由はおそらく、片付けを先延ばしにすることを戒める意味があるのでしょう。</p>
+        </section>
+
+        <section>
+            <h2>〇 ✕ 問題 (Quiz)</h2>
+
+            <div class="quiz-container">
+                <p class="question">ひな祭りは、昔からずっと女の子だけの行事だった？</p>
+                <span class="answer">答え = ✕ (Falso)</span>
+                <div class="img-container">
+                    <img src="oardefault.jpg" alt="" class="content-img">
+                </div>
+                <p>いいえ、もともとは老若男女を問わず、厄を祓うための行事でした。</p>
+            </div>
+
+            <div class="quiz-container">
+                <p class="question">関東と関西では、お殿様とお雛様の左右の座る位置が逆になる？</p>
+                <div class="img-container">
+                    <img src="日本東西-1024x768.jpg" alt="日本東西" class="content-img">
+                </div>
+                <span class="answer answer-correct">答え = 〇 (Verdadero)</span>
+                <p>正確です。東京（関東）と京都（関西）では伝統的に左右が逆になります。</p>
+            </div>
+
+            <div class="quiz-container">
+                <p class="question">ひな祭りの時に子供が飲む甘酒には、必ずアルコールが入ってる？</p>
+                <div class="img-container">
+                    <img src="甘酒.webp" alt="甘酒" class="content-img">
+                </div>
+                <span class="answer">答え = ✕ (Falso)</span>
+                <p>いいえ、甘酒には「米麹」から作られるアルコール分0%のものがあります。</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        Zengaku &copy; José David Guerra Torres 2026
+    </footer>
+
+    <script>
+        function updateClock() {
+            const now = new Date();
+            const hours = String(now.getHours()).padStart(2, '0');
+            const minutes = String(now.getMinutes()).padStart(2, '0');
+            const seconds = String(now.getSeconds()).padStart(2, '0');
+            
+            const timeString = `${hours}:${minutes}:${seconds}`;
+            const clockElement = document.getElementById('live-clock');
+            if (clockElement) {
+                clockElement.textContent = timeString;
+            }
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+    </script>
+
+</body>
+</html>
